@@ -1,0 +1,106 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# PARQUET E DADOS
+# ==========================================
+*.parquet
+*.parquet.*
+.parquet
+.parquet*
+**/*.parquet
+**/*.parquet.*
+
+# Outros arquivos de dados potencialmente grandes
+*.csv
+*.feather
+*.arrow
+*.orc
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# ==========================================
+# AIDER - HISTÓRICO E CONFIGURAÇÕES
+# ==========================================
+.aider*
+**/.aider*
+.aider/
+.aider*/
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache.v3/
+roteiro_implementacao.md
+
+# ==========================================
+# TOKENS, CHAVES E SEGREDOS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.env
+
+secrets/
+secret/
+secrets.*
+credentials/
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.keystore
+
+# Arquivos comuns de credenciais
+*token*
+*secret*
+*credential*
+*api_key*
+*apikey*
+*access_key*
+*private_key*
+
+# ==========================================
+# LOGS E TEMPORÁRIOS
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# ==========================================
+# IDEs E EDITORES
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# SISTEMAS OPERACIONAIS
+# ==========================================
+.Trash-*
